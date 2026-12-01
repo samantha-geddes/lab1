@@ -11,7 +11,10 @@ def subtract(a, b):
 
 def multiply(a, b):
     return a * b
-
+def modulus(a, b):
+    if b==0:
+        return "cannot divide by zero"
+    return a % b
 
 print("Simple Calculator")
 
@@ -21,6 +24,6 @@ num2 = float(input("Enter second number: "))
 print("Addition:", add(num1, num2))
 print("Subtraction:", subtract(num1, num2))
 print("Multiplication: ", multiply(num1, num2))
-
+print("Remainder:",modulus(num1, num2))
 
 
