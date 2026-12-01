@@ -1,14 +1,17 @@
 # lab1
 
 
-# GitHub Collaboration Assignment
-# Simple Calculator
+# GitHub Assignment
 
 def add(a, b):
     return a + b
 
 def subtract(a, b):
     return a - b
+
+def multiply(a, b):
+    return a * b
+
 
 print("Simple Calculator")
 
@@ -17,5 +20,7 @@ num2 = float(input("Enter second number: "))
 
 print("Addition:", add(num1, num2))
 print("Subtraction:", subtract(num1, num2))
+print("Multiplication: ", multiply(num1, num2))
+
 
 
